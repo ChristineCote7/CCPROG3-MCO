@@ -11,26 +11,28 @@ public class Date {
   }
 
   public int getDateNumber() {
-    return dateNumber;
+      return dateNumber;
   }
 
   public double getPricePerNight() {
-    return pricePerNight;
+      return pricePerNight;
   }
 
-  public boolean isAvailable() {
-    //add
-  }
+    public boolean isAvailable() {
+        //add (if dateNumber is in availableDates[]?)
+        return isAvailable;
+    }
 
-  public void setAvailable(boolean available) {
-    //add
-  }
+    public void setAvailable(boolean available) {
+        this.isAvailable = available;
+    }
 
-  public void setEnvironmentalModifier(double modifier) {
-    //add
-  }
+    public void setEnvironmentalModifier(double modifier) {
+        this.environmentalModifier = modifier;
+    }
 
-  public double calculateActualPrice() {
-    //add
-  }
+    public double calculateActualPrice() {
+        //add (dateNumber * pricePerNight? i think we should use checkindate and checkoutdate but its in reservations pa though...)
+
+    }
 }
