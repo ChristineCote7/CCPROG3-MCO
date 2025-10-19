@@ -16,7 +16,7 @@ public class SimulateBooking {
   }
 
   public String getGuestName() {
-    return guestName;
+      return guestName;
   }
 
   //public Property property() {
@@ -24,30 +24,35 @@ public class SimulateBooking {
   //}
 
   public int getCheckInDate() {
-    return checkInDate;
+      return checkInDate;
   }
 
   public int getCheckOutDate() {
-    return checkOutDate;
+      return checkOutDate;
   }
 
   public double getTotalPrice() {
-    return totalPrice;
+      return totalPrice;
   }
 
-  //public double[] getPriceBreakdown() {
-    //return priceBreakdown[];
-  //}
+  public double[] getPriceBreakdown() {
+    return priceBreakdown;
+  }
   
   public void calculateTotalPrice() {
-    //add
+    totalPrice = (checkInDate - checkOutDate) //* pricePerNight?;
   }
 
   public boolean validateDates() {
-    //add
+    if (checkOutDate - checkInDate > 0) {
+        return true;
+    }
+    else {
+        return false;
+    }
   }
 
   public int getDuration() {
-    //add
+    return checkOutDate - checkInDate;
   }
 }

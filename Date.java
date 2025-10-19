@@ -32,7 +32,7 @@ public class Date {
     }
 
     public double calculateActualPrice() {
-        //add (dateNumber * pricePerNight? i think we should use checkindate and checkoutdate but its in reservations pa though...)
+        //add (dateNumber + pricePerNight? i think we should use checkindate and checkoutdate but its in reservations pa though...)
 
     }
 }
